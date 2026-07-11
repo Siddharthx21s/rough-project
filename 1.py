@@ -7,5 +7,6 @@ def greet():
 # Calling the function
 greet()
 
+print("hello this is siddharth")
 
     
