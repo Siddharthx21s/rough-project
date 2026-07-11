@@ -8,5 +8,6 @@ def greet():
 greet()
 
 print("hello this is siddharth")
-
-    
+num_1=int(input("1st num"))
+num_2 =int(input("2nd num"))
+print(num_1+num_2)
